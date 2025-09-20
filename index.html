@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Lindorm Transport</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BoxIcons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <div class="header-container">
+          <div class="logo">
+            <a href="index.html">
+              <img src="img/lindorm-transport.png" alt="Lindorm Transport" />
+            </a>
+          </div>
+
+          <div class="mobile-toggle">
+            <i class="bx bx-menu"></i>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about-us.html">Tentang Kami</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="#">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Nggak Cuma Perjalanan, Tapi Experience</h1>
+          <p>
+            Nikmati perjalanan tepat waktu dengan layanan aman dan nyaman.
+            Ngapain nunggu? Cus amankan trip mu sekarang!
+          </p>
+          <div>
+            <a href="#packages" class="btn btn-primary">Lihat Paket</a>
+            <a href="booking.html" class="btn btn-outline">Booking Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-title">
+          <h2>
+            Nikmati Paket Perjalanan <br />
+            Tepat Waktu, Aman, dan Nyaman
+          </h2>
+          <p>
+            Mulai dari antar jemput bandara, perjalanan wisuda, hingga
+            pengantaran ke toko oleh-oleh favorit Jogja.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Paket Bandara -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/airport.png" alt="Paket Bandara YIA" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Bandara YIA</h3>
+              <p class="card-text">
+                Paket Bandara YIA menghadirkan layanan antar sekaligus jemput,
+                sehingga perjalanan Anda ke bandara maupun saat kembali ke kota
+                jadi lebih mudah, nyaman, dan tepat waktu
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span
+                    >Gratis waktu tunggu kedatangan pesawat hingga 60
+                    menit</span
+                  >
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <p class="price-note">*Harga mulai dari</p>
+                <div class="card-price">Rp400.000</div>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Nama Penumpang</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Nomor WhatsApp</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Jumlah Penumpang</label>
+                  <select class="form-control" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Lokasi Penjemputan/Tujuan (Hotel, Rumah, Gedung,
+                    dll)</label
+                  >
+                  <textarea
+                    name=""
+                    id=""
+                    class="form-control"
+                    required
+                  ></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Tanggal</label>
+                  <input type="date" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Waktu</label>
+                  <input type="time" class="form-control" required />
+                </div>
+                <button type="submit" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Paket Wisuda -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/graduation.png" alt="Paket Wisuda" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Wisuda</h3>
+              <p class="card-text">
+                Paket Wisuda mencakup layanan antar sekaligus jemput bandara
+                serta antar sekaligus jemput ke lokasi wisuda. Dengan layanan
+                ini, perjalanan Anda bersama keluarga menjadi lebih praktis,
+                nyaman, dan tanpa khawatir transportasi
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span
+                    >Gratis waktu tunggu kedatangan pesawat hingga 60
+                    menit</span
+                  >
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-map"></i>
+                  <span>Pengantaran dan penjemputan ke lokasi wisuda</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <p class="price-note">*Harga mulai dari</p>
+                <div class="card-price">Rp500.000</div>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Nama Penumpang</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Nomor WhatsApp</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Jumlah Penumpang</label>
+                  <select class="form-control" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Lokasi Tujuan (Hotel, Rumah, Gedung, dll)</label
+                  >
+                  <textarea
+                    name=""
+                    id=""
+                    class="form-control"
+                    required
+                  ></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Tanggal</label>
+                  <input type="date" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Waktu</label>
+                  <input type="time" class="form-control" required />
+                </div>
+                <button type="submit" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Paket Oleh-Oleh -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/bakpia.png" alt="Paket Oleh-Oleh" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Oleh-Oleh</h3>
+              <p class="card-text">
+                Paket Oleh-Oleh termasuk antar sekaligus jemput bandara serta
+                singgah ke pusat Bakpia Pathok 25 saat perjalanan balik ke
+                bandara, agar pulang lebih praktis dan tetap membawa buah tangan
+                khas Jogja
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span
+                    >Gratis waktu tunggu kedatangan pesawat hingga 60
+                    menit</span
+                  >
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-map"></i>
+                  <span
+                    >Pengantaran ke pusat oleh-oleh Bakpia Pathok 25 (pabrik
+                    resmi) saat perjalanan balik ke bandara</span
+                  >
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <p class="price-note">*Harga mulai dari</p>
+                <div class="card-price">Rp450.000</div>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Nama Penumpang</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Nomor WhatsApp</label>
+                  <input type="text" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Jumlah Penumpang</label>
+                  <select class="form-control" required>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label"
+                    >Lokasi Tujuan (Hotel, Rumah, Gedung, dll)</label
+                  >
+                  <textarea
+                    name=""
+                    id=""
+                    class="form-control"
+                    required
+                  ></textarea>
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Tanggal</label>
+                  <input type="date" class="form-control" required />
+                </div>
+                <div class="form-group">
+                  <label class="form-label">Waktu</label>
+                  <input type="time" class="form-control" required />
+                </div>
+                <button type="submit" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <img
+              src="img/lindorm-transport.png"
+              alt="Lindorm Transport"
+              style="height: 40px; margin-bottom: 20px"
+            />
+            <p>Perjalanan tepat waktu dengan layanan aman dan nyaman.</p>
+            <div class="social-links">
+              <a href="#"><i class="bx bxl-instagram"></i></a>
+              <a href="#"><i class="bx bxl-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Link Cepat</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">Tentang Kami</a></li>
+              <li><a href="booking.html">Booking</a></li>
+              <li><a href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Layanan Kami</h3>
+            <ul class="footer-links">
+              <li><a href="#">Paket Antar Jemput Bandara YIA</a></li>
+              <li><a href="#">Paket Bandara YIA</a></li>
+              <li><a href="#">Paket Wisuda</a></li>
+              <li><a href="#">Paket Oleh-Oleh</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Kontak Kami</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="bx bx-map"></i> Jl. Seturan I No. 272, Caturtunggal,
+                Depok, Sleman.
+              </li>
+              <li>
+                <a href=""><i class="bx bx-phone"></i> 088215305656</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 Lindorm Transport. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.getElementById("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      document
+        .querySelector(".mobile-toggle")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.toggle("active");
+        });
+
+      // Close mobile menu when clicking on links
+      document.querySelectorAll(".nav-menu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.remove("active");
+        });
+      });
+
+      // Simple form interaction
+      document.querySelectorAll("select").forEach((select) => {
+        select.addEventListener("change", function () {
+          // You can add price calculation logic here based on selection
+        });
+      });
+
+      // Function untuk mengirim data form ke WhatsApp
+      document.querySelectorAll(".form-booking-bundle").forEach((form) => {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          // Mengumpulkan data dari form
+          const packageName =
+            this.closest(".package-card").querySelector(
+              ".card-title"
+            ).textContent;
+
+          // Membuat pesan WhatsApp
+          let message = `*Assalamu'alaikum, Lindorm Transport 🙏*%0A%0A
+          Saya ingin melakukan pemesanan untuk paket antar jemput dengan detail sebagai berikut:%0A`;
+          message += `Paket: ${packageName}%0A%0A`;
+
+          // Menambahkan setiap field ke pesan sesuai urutan
+          this.querySelectorAll(".form-group").forEach((group) => {
+            const label = group.querySelector(".form-label").textContent;
+            const input = group.querySelector(".form-control");
+            let value = "";
+
+            // Untuk textarea dan input biasa
+            if (
+              input.tagName === "TEXTAREA" ||
+              input.type === "text" ||
+              input.type === "date" ||
+              input.type === "time"
+            ) {
+              value = input.value;
+            } else if (input.tagName === "SELECT") {
+              value = input.options[input.selectedIndex].text;
+            }
+
+            // Format khusus untuk tanggal dan waktu
+            if (input.type === "date" && value) {
+              const dateObj = new Date(value);
+              value = dateObj.toLocaleDateString("id-ID", {
+                weekday: "long",
+                year: "numeric",
+                month: "long",
+                day: "numeric",
+              });
+            }
+
+            if (input.type === "time" && value) {
+              const timeParts = value.split(":");
+              value = `${timeParts[0]}:${timeParts[1]}`;
+            }
+
+            message += `*${label}*%0A${value}%0A%0A`;
+          });
+
+          // Redirect ke WhatsApp
+          window.open(`https://wa.me/6281391897755?text=${message}`, "_blank");
+        });
+      });
+    </script>
+  </body>
+</html>

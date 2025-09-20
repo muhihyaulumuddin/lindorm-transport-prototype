@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booking | Lindorm Transport</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BoxIcons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      :root {
+        --primary: #2d6a4f;
+        --primary-light: #40916c;
+        --primary-dark: #1b4332;
+        --secondary: #ff9e00;
+        --secondary-light: #ffb74d;
+        --light: #f8f9fa;
+        --dark: #212529;
+        --gray: #6c757d;
+        --light-gray: #e9ecef;
+        --border-radius: 12px;
+        --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        --transition: all 0.3s ease;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: var(--dark);
+        line-height: 1.6;
+        overflow-x: hidden;
+        background-color: #f9f9f9;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      ul {
+        list-style: none;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        border-radius: var(--border-radius);
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+      }
+
+      /* Header Styles */
+      header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+        transition: var(--transition);
+      }
+
+      header.scrolled {
+        padding: 10px 0;
+        background-color: rgba(255, 255, 255, 0.98);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+      }
+
+      .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 0;
+      }
+
+      .logo img {
+        height: 50px;
+        transition: var(--transition);
+      }
+
+      header.scrolled .logo img {
+        height: 40px;
+      }
+
+      .nav-menu {
+        display: flex;
+        align-items: center;
+      }
+
+      .nav-menu li {
+        margin: 0 5px;
+        position: relative;
+      }
+
+      .nav-menu li a {
+        font-weight: 500;
+        padding: 10px 15px;
+        border-radius: 6px;
+        transition: var(--transition);
+      }
+
+      .nav-menu li a:hover,
+      .nav-menu li a.active {
+        color: var(--primary);
+        background-color: rgba(45, 106, 79, 0.1);
+      }
+
+      .mobile-toggle {
+        display: none;
+        font-size: 24px;
+        cursor: pointer;
+      }
+
+      /* Breadcrumb */
+      .breadcrumb {
+        padding: 15px 0;
+        background-color: var(--light);
+        margin-top: 80px;
+      }
+
+      .breadcrumb-content {
+        display: flex;
+        align-items: center;
+        font-size: 0.9rem;
+      }
+
+      .breadcrumb-content a {
+        color: var(--primary);
+        transition: var(--transition);
+      }
+
+      .breadcrumb-content a:hover {
+        color: var(--primary-dark);
+      }
+
+      .breadcrumb-content span {
+        margin: 0 10px;
+        color: var(--gray);
+      }
+
+      /* Hero Section */
+      .page-hero {
+        background: linear-gradient(
+            rgba(45, 106, 79, 0.85),
+            rgba(45, 106, 79, 0.85)
+          ),
+          url("img/transport-bg.jpg");
+        background-size: cover;
+        background-position: center;
+        color: white;
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .page-hero h1 {
+        font-size: 2.8rem;
+        font-weight: 800;
+        margin-bottom: 20px;
+      }
+
+      .page-hero p {
+        font-size: 1.2rem;
+        opacity: 0.9;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* Booking Section */
+      .booking-section {
+        padding: 80px 0;
+      }
+
+      .booking-container {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 50px;
+        align-items: start;
+      }
+
+      .booking-steps {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 30px;
+        box-shadow: var(--box-shadow);
+        position: sticky;
+        top: 100px;
+      }
+
+      .step-title {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--primary-dark);
+        margin-bottom: 30px;
+        text-align: center;
+        position: relative;
+        padding-bottom: 15px;
+      }
+
+      .step-title::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 60px;
+        height: 3px;
+        background-color: var(--secondary);
+      }
+
+      .step {
+        margin-bottom: 25px;
+        padding-left: 35px;
+        position: relative;
+      }
+
+      .step-number {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 25px;
+        height: 25px;
+        background: var(--primary);
+        color: white;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .step h3 {
+        font-size: 1.1rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: var(--dark);
+      }
+
+      .step p {
+        color: var(--gray);
+        font-size: 0.95rem;
+        line-height: 1.5;
+      }
+
+      .booking-form-container {
+        background: white;
+        border-radius: var(--border-radius);
+        padding: 30px;
+        box-shadow: var(--box-shadow);
+      }
+
+      .form-title {
+        font-size: 1.8rem;
+        font-weight: 700;
+        color: var(--primary-dark);
+        margin-bottom: 25px;
+        text-align: center;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 8px;
+        color: var(--dark);
+      }
+
+      .form-label span {
+        color: #e74c3c;
+      }
+
+      .form-control {
+        width: 100%;
+        padding: 12px 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        background: white;
+        font-family: inherit;
+        transition: var(--transition);
+        font-size: 1rem;
+      }
+
+      .form-control:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(45, 106, 79, 0.1);
+      }
+
+      textarea.form-control {
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      .form-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+      }
+
+      .package-options {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .package-option {
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        padding: 15px;
+        text-align: center;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+
+      .package-option:hover {
+        border-color: var(--primary-light);
+      }
+
+      .package-option.selected {
+        border-color: var(--primary);
+        background-color: rgba(45, 106, 79, 0.05);
+      }
+
+      .package-option img {
+        height: 80px;
+        object-fit: contain;
+        margin-bottom: 10px;
+      }
+
+      .package-option h4 {
+        font-size: 1rem;
+        font-weight: 600;
+        margin-bottom: 5px;
+        color: var(--dark);
+      }
+
+      .package-option p {
+        font-size: 0.9rem;
+        color: var(--gray);
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 14px 30px;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: var(--transition);
+        border: none;
+        cursor: pointer;
+        font-family: inherit;
+        text-align: center;
+        font-size: 1rem;
+      }
+
+      .btn-primary {
+        background-color: var(--primary);
+        color: white;
+        width: 100%;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--primary-light);
+        transform: translateY(-3px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      /* Summary Section */
+      .summary-section {
+        background: var(--light);
+        border-radius: var(--border-radius);
+        padding: 25px;
+        margin-top: 30px;
+      }
+
+      .summary-title {
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 15px;
+        color: var(--primary-dark);
+      }
+
+      .summary-item {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 10px;
+        padding-bottom: 10px;
+        border-bottom: 1px solid #eee;
+      }
+
+      .summary-item:last-child {
+        border-bottom: none;
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+
+      .summary-total {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 15px;
+        padding-top: 15px;
+        border-top: 2px solid #ddd;
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: var(--primary);
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--primary-dark);
+        color: white;
+        padding: 80px 0 30px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 40px;
+        margin-bottom: 50px;
+      }
+
+      .footer-column h3 {
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+      }
+
+      .footer-column h3::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 3px;
+        background-color: var(--secondary);
+      }
+
+      .footer-column p {
+        opacity: 0.8;
+        margin-bottom: 20px;
+        line-height: 1.6;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+      }
+
+      .footer-links a {
+        opacity: 0.8;
+        transition: var(--transition);
+        display: block;
+        padding: 3px 0;
+      }
+
+      .footer-links a:hover {
+        opacity: 1;
+        color: var(--secondary);
+        padding-left: 5px;
+      }
+
+      .footer-links li i {
+        margin-right: 10px;
+        width: 20px;
+      }
+
+      .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 20px;
+      }
+
+      .social-links a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, 0.1);
+        transition: var(--transition);
+      }
+
+      .social-links a:hover {
+        background-color: var(--secondary);
+        transform: translateY(-3px);
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        font-size: 0.9rem;
+        opacity: 0.7;
+      }
+
+      /* Responsive Styles */
+      @media (max-width: 992px) {
+        .booking-container {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .booking-steps {
+          position: static;
+          margin-bottom: 30px;
+        }
+
+        .mobile-toggle {
+          display: block;
+        }
+
+        .nav-menu {
+          position: fixed;
+          top: 80px;
+          right: -100%;
+          width: 280px;
+          height: calc(100vh - 80px);
+          background: white;
+          flex-direction: column;
+          padding: 40px 20px;
+          box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+          transition: 0.4s;
+        }
+
+        .nav-menu.active {
+          right: 0;
+        }
+
+        .nav-menu li {
+          margin: 10px 0;
+          width: 100%;
+        }
+
+        .nav-menu li a {
+          display: block;
+          padding: 12px 15px;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .page-hero {
+          padding: 60px 0;
+        }
+
+        .page-hero h1 {
+          font-size: 2.2rem;
+        }
+
+        .page-hero p {
+          font-size: 1rem;
+        }
+
+        .booking-section {
+          padding: 60px 0;
+        }
+
+        .form-title {
+          font-size: 1.5rem;
+        }
+
+        .form-row {
+          grid-template-columns: 1fr;
+        }
+
+        .package-options {
+          grid-template-columns: 1fr;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+
+        .footer-column h3::after {
+          left: 50%;
+          transform: translateX(-50%);
+        }
+
+        .social-links {
+          justify-content: center;
+        }
+      }
+
+      @media (max-width: 576px) {
+        .page-hero h1 {
+          font-size: 1.8rem;
+        }
+
+        .booking-steps,
+        .booking-form-container {
+          padding: 20px;
+        }
+
+        .step-title {
+          font-size: 1.3rem;
+        }
+
+        .form-title {
+          font-size: 1.3rem;
+        }
+
+        .btn {
+          padding: 12px 25px;
+          font-size: 0.9rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <div class="header-container">
+          <div class="logo">
+            <a href="index.html">
+              <img src="img/lindorm-transport.png" alt="Lindorm Transport" />
+            </a>
+          </div>
+
+          <div class="mobile-toggle">
+            <i class="bx bx-menu"></i>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about-us.html">Tentang Kami</a></li>
+            <li><a href="booking.html" class="active">Booking</a></li>
+            <li><a href="#">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+      <div class="container">
+        <div class="breadcrumb-content">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <a href="booking.html">Booking</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Booking Lindorm Transport</h1>
+        <p>
+          Pesan layanan transportasi kami dengan mudah dan cepat. Isi form
+          berikut untuk melakukan pemesanan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+      <div class="container">
+        <div class="booking-container">
+          <div class="booking-steps">
+            <h2 class="step-title">Proses Booking</h2>
+
+            <div class="step">
+              <div class="step-number">1</div>
+              <h3>Pilih Paket Layanan</h3>
+              <p>
+                Pilih paket layanan yang sesuai dengan kebutuhan perjalanan
+                Anda.
+              </p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">2</div>
+              <h3>Isi Data Diri</h3>
+              <p>
+                Lengkapi formulir dengan data diri dan informasi perjalanan
+                Anda.
+              </p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">3</div>
+              <h3>Konfirmasi & Pembayaran</h3>
+              <p>
+                Konfirmasi pemesanan dan lakukan pembayaran untuk mengamankan
+                booking.
+              </p>
+            </div>
+
+            <div class="step">
+              <div class="step-number">4</div>
+              <h3>Siap Berangkat</h3>
+              <p>
+                Terima konfirmasi dan siap untuk menikmati perjalanan nyaman
+                bersama kami.
+              </p>
+            </div>
+          </div>
+
+          <div class="booking-form-container">
+            <h2 class="form-title">Form Pemesanan</h2>
+
+            <form id="bookingForm">
+              <div class="form-group">
+                <label class="form-label"
+                  >Pilih Paket Layanan <span>*</span></label
+                >
+                <div class="package-options">
+                  <div
+                    class="package-option"
+                    data-package="bandara"
+                    data-price="150000"
+                  >
+                    <img src="img/airport.png" alt="Paket Bandara" />
+                    <h4>Paket Bandara</h4>
+                    <p>Rp 150.000</p>
+                  </div>
+
+                  <div
+                    class="package-option"
+                    data-package="wisuda"
+                    data-price="350000"
+                  >
+                    <img src="img/graduation.png" alt="Paket Wisuda" />
+                    <h4>Paket Wisuda</h4>
+                    <p>Rp 350.000</p>
+                  </div>
+
+                  <div
+                    class="package-option"
+                    data-package="oleh-oleh"
+                    data-price="250000"
+                  >
+                    <img src="img/bakpia.png" alt="Paket Oleh-Oleh" />
+                    <h4>Paket Oleh-Oleh</h4>
+                    <p>Rp 250.000</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label">Nama Lengkap <span>*</span></label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="Masukkan nama lengkap"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Nomor Telepon <span>*</span></label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    placeholder="Contoh: 081234567890"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Email <span>*</span></label>
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Contoh: nama@email.com"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label"
+                    >Tanggal Jemput <span>*</span></label
+                  >
+                  <input type="date" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Waktu Jemput <span>*</span></label>
+                  <input type="time" class="form-control" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label class="form-label"
+                    >Lokasi Penjemputan <span>*</span></label
+                  >
+                  <select class="form-control" required>
+                    <option value="">Pilih Lokasi Penjemputan</option>
+                    <option value="Kota Yogyakarta">Kota Yogyakarta</option>
+                    <option value="Kabupaten Sleman">Kabupaten Sleman</option>
+                    <option value="Kabupaten Bantul">Kabupaten Bantul</option>
+                    <option value="Kabupaten Kulon Progo">
+                      Kabupaten Kulon Progo
+                    </option>
+                    <option value="Kabupaten Gunung Kidul">
+                      Kabupaten Gunung Kidul
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Kecamatan <span>*</span></label>
+                  <select class="form-control" required>
+                    <option value="">Pilih Kecamatan</option>
+                    <option value="Kecamatan Gondokusuman">
+                      Kecamatan Gondokusuman
+                    </option>
+                    <option value="Kecamatan Gondomanan">
+                      Kecamatan Gondomanan
+                    </option>
+                    <option value="Kecamatan Baciro">Kecamatan Baciro</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label"
+                  >Alamat Lengkap Penjemputan <span>*</span></label
+                >
+                <textarea
+                  class="form-control"
+                  placeholder="Masukkan alamat lengkap penjemputan"
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Tujuan <span>*</span></label>
+                <input
+                  type="text"
+                  class="form-control"
+                  placeholder="Masukkan tujuan perjalanan"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Catatan Tambahan (Opsional)</label>
+                <textarea
+                  class="form-control"
+                  placeholder="Masukkan catatan tambahan untuk driver"
+                ></textarea>
+              </div>
+
+              <div class="summary-section">
+                <h3 class="summary-title">Ringkasan Pemesanan</h3>
+
+                <div class="summary-item">
+                  <span>Paket Layanan:</span>
+                  <span id="summary-package">-</span>
+                </div>
+
+                <div class="summary-item">
+                  <span>Tanggal:</span>
+                  <span id="summary-date">-</span>
+                </div>
+
+                <div class="summary-item">
+                  <span>Waktu:</span>
+                  <span id="summary-time">-</span>
+                </div>
+
+                <div class="summary-item">
+                  <span>Lokasi Penjemputan:</span>
+                  <span id="summary-location">-</span>
+                </div>
+
+                <div class="summary-total">
+                  <span>Total Biaya:</span>
+                  <span id="summary-total">Rp 0</span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">
+                Lanjutkan ke Pembayaran
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <img
+              src="img/lindorm-transport.png"
+              alt="Lindorm Transport"
+              style="
+                height: 40px;
+                margin-bottom: 20px;
+                filter: brightness(0) invert(1);
+              "
+            />
+            <p>
+              Layanan transportasi terpercaya di Yogyakarta dengan pengalaman
+              perjalanan yang nyaman dan menyenangkan.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="bx bxl-facebook"></i></a>
+              <a href="#"><i class="bx bxl-instagram"></i></a>
+              <a href="#"><i class="bx bxl-twitter"></i></a>
+              <a href="#"><i class="bx bxl-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Link Cepat</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">Tentang Kami</a></li>
+              <li><a href="booking.html">Booking</a></li>
+              <li><a href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Layanan Kami</h3>
+            <ul class="footer-links">
+              <li><a href="#">Antar Jemput Bandara</a></li>
+              <li><a href="#">Transportasi Wisuda</a></li>
+              <li><a href="#">Tour Oleh-Oleh</a></li>
+              <li><a href="#">Transportasi Wisata</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Kontak Kami</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="bx bx-map"></i> Jl. Contoh Alamat No. 123, Yogyakarta
+              </li>
+              <li><i class="bx bx-phone"></i> +62 812-3456-7890</li>
+              <li><i class="bx bx-envelope"></i> info@lindormtransport.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 Lindorm Transport. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.getElementById("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      document
+        .querySelector(".mobile-toggle")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.toggle("active");
+        });
+
+      // Close mobile menu when clicking on links
+      document.querySelectorAll(".nav-menu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.remove("active");
+        });
+      });
+
+      // Package selection
+      const packageOptions = document.querySelectorAll(".package-option");
+      let selectedPackage = null;
+
+      packageOptions.forEach((option) => {
+        option.addEventListener("click", function () {
+          // Remove selected class from all options
+          packageOptions.forEach((opt) => opt.classList.remove("selected"));
+
+          // Add selected class to clicked option
+          this.classList.add("selected");
+
+          // Update selected package
+          selectedPackage = this;
+
+          // Update summary
+          updateSummary();
+        });
+      });
+
+      // Form input listeners for real-time summary update
+      document.querySelectorAll("input, select").forEach((input) => {
+        input.addEventListener("change", updateSummary);
+      });
+
+      // Update summary function
+      function updateSummary() {
+        // Package
+        const packageName = selectedPackage
+          ? selectedPackage.querySelector("h4").textContent
+          : "-";
+        document.getElementById("summary-package").textContent = packageName;
+
+        // Date
+        const dateInput = document.querySelector('input[type="date"]');
+        const dateValue = dateInput.value
+          ? new Date(dateInput.value).toLocaleDateString("id-ID")
+          : "-";
+        document.getElementById("summary-date").textContent = dateValue;
+
+        // Time
+        const timeInput = document.querySelector('input[type="time"]');
+        document.getElementById("summary-time").textContent =
+          timeInput.value || "-";
+
+        // Location
+        const locationSelect = document.querySelector("select");
+        document.getElementById("summary-location").textContent =
+          locationSelect.value || "-";
+
+        // Total price
+        const price = selectedPackage
+          ? selectedPackage.getAttribute("data-price")
+          : 0;
+        document.getElementById("summary-total").textContent = `Rp ${parseInt(
+          price
+        ).toLocaleString("id-ID")}`;
+      }
+
+      // Form submission
+      document
+        .getElementById("bookingForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          if (!selectedPackage) {
+            alert("Silakan pilih paket layanan terlebih dahulu");
+            return;
+          }
+
+          // Here you would typically send the form data to a server
+          alert(
+            "Pemesanan berhasil! Kami akan segera menghubungi Anda untuk konfirmasi."
+          );
+          this.reset();
+
+          // Reset package selection
+          packageOptions.forEach((opt) => opt.classList.remove("selected"));
+          selectedPackage = null;
+          updateSummary();
+        });
+    </script>
+  </body>
+</html>

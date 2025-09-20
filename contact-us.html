@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home | Lindorm Transport</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- BoxIcons -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="header">
+      <div class="container">
+        <div class="header-container">
+          <div class="logo">
+            <a href="index.html">
+              <img src="img/lindorm-transport.png" alt="Lindorm Transport" />
+            </a>
+          </div>
+
+          <div class="mobile-toggle">
+            <i class="bx bx-menu"></i>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about-us.html">Tentang Kami</a></li>
+            <li><a href="booking.html">Booking</a></li>
+            <li><a href="#">Hubungi Kami</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Nggak Cuma Perjalanan, Tapi Experience</h1>
+          <p>
+            Nikmati perjalanan nyaman dengan layanan transportasi terbaik di
+            Jogja. Ngapain nunggu? Cus amankan trip mu sekarang!
+          </p>
+          <div>
+            <a href="#packages" class="btn btn-primary">Lihat Paket</a>
+            <a href="booking.html" class="btn btn-outline">Booking Sekarang</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="section" id="packages">
+      <div class="container">
+        <div class="section-title">
+          <h2>Nikmati Paket Perjalanan Aman & Praktis</h2>
+          <p>
+            Mulai dari antar jemput bandara, perjalanan wisuda, hingga
+            pengantaran ke toko oleh-oleh favorit Jogja.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <!-- Paket Bandara -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/airport.png" alt="Paket Bandara YIA" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Bandara YIA</h3>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam,
+                exercitationem!
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span>Free waiting time 60 menit</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <div class="card-price">Rp 150.000</div>
+                <p class="price-note">*Harga dapat berubah sesuai jarak</p>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Kota/Kabupaten</label>
+                  <select class="form-control">
+                    <option value="Kota Yogyakarta">Kota Yogyakarta</option>
+                    <option value="Kabupaten Sleman">Kabupaten Sleman</option>
+                    <option value="Kabupaten Bantul">Kabupaten Bantul</option>
+                    <option value="Kabupaten Kulon Progo">
+                      Kabupaten Kulon Progo
+                    </option>
+                    <option value="Kabupaten Gunung Kidul">
+                      Kabupaten Gunung Kidul
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Kecamatan</label>
+                  <select class="form-control">
+                    <option value="Kecamatan Gondokusuman">
+                      Kecamatan Gondokusuman
+                    </option>
+                    <option value="Kecamatan Gondomanan">
+                      Kecamatan Gondomanan
+                    </option>
+                    <option value="Kecamatan Baciro">Kecamatan Baciro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Biaya Perjalanan</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    value="Rp 150.000"
+                    readonly
+                  />
+                </div>
+
+                <button type="button" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Paket Wisuda -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/graduation.png" alt="Paket Wisuda" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Wisuda</h3>
+              <p class="card-text">
+                Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                Itaque, blanditiis.
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span>Free waiting kedatangan pesawat hingga 60 menit</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <div class="card-price">Rp 350.000</div>
+                <p class="price-note">*Termasuk 2 lokasi photoshoot</p>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Kota/Kabupaten</label>
+                  <select class="form-control">
+                    <option value="Kota Yogyakarta">Kota Yogyakarta</option>
+                    <option value="Kabupaten Sleman">Kabupaten Sleman</option>
+                    <option value="Kabupaten Bantul">Kabupaten Bantul</option>
+                    <option value="Kabupaten Kulon Progo">
+                      Kabupaten Kulon Progo
+                    </option>
+                    <option value="Kabupaten Gunung Kidul">
+                      Kabupaten Gunung Kidul
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Kecamatan</label>
+                  <select class="form-control">
+                    <option value="Kecamatan Gondokusuman">
+                      Kecamatan Gondokusuman
+                    </option>
+                    <option value="Kecamatan Gondomanan">
+                      Kecamatan Gondomanan
+                    </option>
+                    <option value="Kecamatan Baciro">Kecamatan Baciro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Biaya Perjalanan</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    value="Rp 350.000"
+                    readonly
+                  />
+                </div>
+
+                <button type="button" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Paket Oleh-Oleh -->
+          <div class="package-card">
+            <div class="card-img">
+              <img src="img/bakpia.png" alt="Paket Oleh-Oleh" />
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Paket Oleh-Oleh</h3>
+              <p class="card-text">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut,
+                hic?
+              </p>
+
+              <div class="card-features">
+                <div class="card-feature">
+                  <i class="bx bx-user"></i>
+                  <span>Kapasitas hingga 4 penumpang</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-check-circle"></i>
+                  <span>Free waiting kedatangan pesawat hingga 60 menit</span>
+                </div>
+                <div class="card-feature">
+                  <i class="bx bx-drink"></i>
+                  <span>Free air mineral untuk setiap konsumen</span>
+                </div>
+              </div>
+
+              <div class="price">
+                <div class="card-price">Rp 250.000</div>
+                <p class="price-note">*Free antar ke hotel/bandara</p>
+              </div>
+
+              <form action="" class="form-booking-bundle">
+                <div class="form-group">
+                  <label class="form-label">Kota/Kabupaten</label>
+                  <select class="form-control">
+                    <option value="Kota Yogyakarta">Kota Yogyakarta</option>
+                    <option value="Kabupaten Sleman">Kabupaten Sleman</option>
+                    <option value="Kabupaten Bantul">Kabupaten Bantul</option>
+                    <option value="Kabupaten Kulon Progo">
+                      Kabupaten Kulon Progo
+                    </option>
+                    <option value="Kabupaten Gunung Kidul">
+                      Kabupaten Gunung Kidul
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Kecamatan</label>
+                  <select class="form-control">
+                    <option value="Kecamatan Gondokusuman">
+                      Kecamatan Gondokusuman
+                    </option>
+                    <option value="Kecamatan Gondomanan">
+                      Kecamatan Gondomanan
+                    </option>
+                    <option value="Kecamatan Baciro">Kecamatan Baciro</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Biaya Perjalanan</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    value="Rp 250.000"
+                    readonly
+                  />
+                </div>
+
+                <button type="button" class="btn-book">Booking Sekarang</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <img
+              src="img/lindorm-transport.png"
+              alt="Lindorm Transport"
+              style="
+                height: 40px;
+                margin-bottom: 20px;
+                filter: brightness(0) invert(1);
+              "
+            />
+            <p>
+              Layanan transportasi terpercaya di Yogyakarta dengan pengalaman
+              perjalanan yang nyaman dan menyenangkan.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="bx bxl-facebook"></i></a>
+              <a href="#"><i class="bx bxl-instagram"></i></a>
+              <a href="#"><i class="bx bxl-twitter"></i></a>
+              <a href="#"><i class="bx bxl-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h3>Link Cepat</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about-us.html">Tentang Kami</a></li>
+              <li><a href="booking.html">Booking</a></li>
+              <li><a href="#">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Layanan Kami</h3>
+            <ul class="footer-links">
+              <li><a href="#">Antar Jemput Bandara</a></li>
+              <li><a href="#">Transportasi Wisuda</a></li>
+              <li><a href="#">Tour Oleh-Oleh</a></li>
+              <li><a href="#">Transportasi Wisata</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h3>Kontak Kami</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="bx bx-map"></i> Jl. Contoh Alamat No. 123, Yogyakarta
+              </li>
+              <li><i class="bx bx-phone"></i> +62 812-3456-7890</li>
+              <li><i class="bx bx-envelope"></i> info@lindormtransport.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2023 Lindorm Transport. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+      // Header scroll effect
+      window.addEventListener("scroll", function () {
+        const header = document.getElementById("header");
+        if (window.scrollY > 50) {
+          header.classList.add("scrolled");
+        } else {
+          header.classList.remove("scrolled");
+        }
+      });
+
+      // Mobile menu toggle
+      document
+        .querySelector(".mobile-toggle")
+        .addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.toggle("active");
+        });
+
+      // Close mobile menu when clicking on links
+      document.querySelectorAll(".nav-menu a").forEach((link) => {
+        link.addEventListener("click", function () {
+          document.querySelector(".nav-menu").classList.remove("active");
+        });
+      });
+
+      // Simple form interaction
+      document.querySelectorAll("select").forEach((select) => {
+        select.addEventListener("change", function () {
+          // You can add price calculation logic here based on selection
+        });
+      });
+    </script>
+  </body>
+</html>
